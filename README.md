@@ -40,7 +40,7 @@ Built with semantic **HTML5**, **CSS3**, and **vanilla JavaScript** — no frame
 
 ## 🚀 Live Preview
 
-👉 **[GitHub Pages Deployment](https://Augusto047.github.io/interactive-web-pages-javascript/)**
+👉 **[GitHub Pages Deployment](https://software-development-course-2025.github.io/web-development-v2-week-6-assignment/)**
 
 ---
 
